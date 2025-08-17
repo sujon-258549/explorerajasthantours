@@ -1,0 +1,26 @@
+.recommended-image {
+    position: relative; /* Needed for absolute positioning of overlay */
+    background-image: url('../../../public/recommended-bg.jpge.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Dark overlay */
+.recommended-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.452); /* Black with 50% opacity */
+    z-index: 1;
+}
+
+/* Content that sits above the overlay */
+.recommended-content {
+    position: relative; /* Brings content above the overlay */
+    z-index: 2;
+   
+}

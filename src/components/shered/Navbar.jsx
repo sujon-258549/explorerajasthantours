@@ -43,7 +43,7 @@ const Navbar = () => {
   ];
 
   return (
-    <header className="border-b shadow-sm sticky top-0 z-50 bg-white">
+    <header className="border-b py-3 shadow-sm sticky top-0 z-50 bg-white">
       <div className="container mx-auto flex items-center justify-between py-3 px-4 md:px-6">
         {/* Logo */}
         <a href={logo.url} className="flex items-center gap-2">

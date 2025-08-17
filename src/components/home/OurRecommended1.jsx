@@ -6,8 +6,6 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { FaAngleLeft, FaAngleRight, FaRupeeSign, FaStar } from 'react-icons/fa';
-import { FaArrowRightLong } from "react-icons/fa6";
-import { FaArrowLeftLong } from "react-icons/fa6";
 import { MdOutlineAccessTime, MdOutlineFavoriteBorder } from "react-icons/md";
 
 import './swiper.css'
@@ -107,6 +105,7 @@ What impressed me most was their sustainability commitment - they actively suppo
                         src={testimonial.image}
                         alt="Sunset in the mountains"
                       />
+                      <img src="/user.png" className='rounded-full absolute right-5 w-10 -bottom-4 z-40' alt="" />
                       <div className="hover:bg-transparent transition duration-300 absolute bottom-0 top-0 right-0 left-0 bg-gray-900 opacity-25"></div>
                     </a>
                     <a href="#!">

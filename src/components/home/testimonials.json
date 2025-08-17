@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "image": "/t1.png",
+    "name": "Himalayan Trek",
+    "rating": 4.8,
+    "reviews": 24,
+    "price": 18500,
+    "day": 7,
+    "userImage": "/user.png",
+    "location": "Himachal Pradesh, India"
+  },
+  {
+    "id": 2,
+     "image": "/t2.png",
+    "name": "Goa Beach Retreat",
+    "rating": 4.7,
+    "reviews": 18,
+    "price": 12500,
+    "day": 5,
+    "userImage": "/user.png",
+    "location": "Goa, India"
+  },
+  {
+    "id": 3,
+     "image": "/t3.png",
+    "name": "Rajasthan Desert Safari",
+    "rating": 4.9,
+    "reviews": 32,
+    "price": 22000,
+    "day": 4,
+    "userImage": "/user.png",
+    "location": "Jaisalmer, India"
+  },
+  {
+    "id": 4,
+   "image": "/t4.png",
+    "name": "Kerala Backwaters",
+    "rating": 4.9,
+    "reviews": 28,
+    "price": 16500,
+    "day": 6,
+    "userImage": "/user.png",
+    "location": "Alleppey, India"
+  },
+  {
+    "id": 5,
+     "image": "/t5.png",
+    "name": "Wildlife Sanctuary Tour",
+    "rating": 4.6,
+    "reviews": 15,
+    "price": 14200,
+    "day": 3,
+    "userImage": "/user.png",
+    "location": "Ranthambore, India"
+  },
+  {
+    "id": 6,
+    "image": "/t6.png",
+    "name": "Golden Triangle Tour",
+    "rating": 4.7,
+    "reviews": 42,
+    "price": 24500,
+    "day": 8,
+    "userImage": "/user.png",
+    "location": "Delhi-Agra-Jaipur"
+  },
+  {
+    "id": 7,
+    "image": "/t7.png",
+    "name": "Darjeeling Getaway",
+    "rating": 4.8,
+    "reviews": 19,
+    "price": 15800,
+    "day": 5,
+    "userImage": "/user.png",
+    "location": "West Bengal, India"
+  },
+  {
+    "id": 8,
+     "image": "/t8.png",
+    "name": "Ladakh Bike Trip",
+    "rating": 4.9,
+    "reviews": 37,
+    "price": 28500,
+    "day": 10,
+    "userImage": "/user.png",
+    "location": "Ladakh, India"
+  }
+]

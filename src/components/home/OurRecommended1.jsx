@@ -62,7 +62,7 @@ What impressed me most was their sustainability commitment - they actively suppo
 
 
   return (
-    <section className='my-12 py-12 mx-5 lg:mx-0'>
+    <section className=' my-5 md:my-12 py-12 mx-5 lg:mx-0 '>
 
       <div className=" container  relative">
         <h2 className="text-3xl md:text-4xl font-bold  mb-16 text-black">Recommended for you</h2>

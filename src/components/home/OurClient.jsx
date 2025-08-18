@@ -87,10 +87,10 @@ Most remarkably, they captured every adrenaline moment with professional photogr
   };
 
   return (
-    <section className='my-12 py-12 mx-5 lg:mx-0'>
+    <section className='  md:my-12 pt-12 md:py-12 mx-5 lg:mx-0'>
 
       <div className=" container  relative">
-        <h2 className="text-3xl font-bold  mb-8 text-black">Our happy clients</h2>
+        <h2 className="text-3xl font-bold mb-4 md:mb-8 text-black">Our happy clients</h2>
 
         <div className="relative">
           <Swiper

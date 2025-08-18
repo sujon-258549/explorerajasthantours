@@ -7,7 +7,7 @@ const OurRecommended = () => {
         <section className="container">
             <OurRecommended1/>
             <div >
-                <div className=' recommended-image md:flex gap-10 items-center p-10 md:p-16 mt-12'>
+                <div className=' recommended-image md:flex gap-10 items-center p-10 md:p-16 -mt-5 md:mt-12'>
                     <div className='recommended-content'>
                         <h2 className='text-2xl z-10 text-white md:text-3xl font-semibold '>40,000+ SATISFIED CUSTOMERS </h2>
                         <p className='text-white z-10 pt-4'>

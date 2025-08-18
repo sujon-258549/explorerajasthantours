@@ -29,16 +29,7 @@ const Navbar = () => {
   const menu = [
     { title: "Home", url: "/" },
     { title: "About", url: "/about" },
-    {
-      title: "Tours",
-      url: "#",
-      items: [
-        { title: "Cultural Tours", url: "/tours/cultural" },
-        { title: "Adventure Tours", url: "/tours/adventure" },
-        { title: "Heritage Tours", url: "/tours/heritage" },
-      ],
-    },
-    { title: "Happy Customers", url: "/customers" },
+    { title: "Services", url: "/services" },
     { title: "Contact", url: "/contact" },
   ];
 

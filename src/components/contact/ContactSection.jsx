@@ -15,7 +15,7 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { FaMapMarkerAlt, FaPhoneAlt, FaWhatsapp, FaEnvelope, FaPaperPlane } from "react-icons/fa";
-import Location from "./Location";
+
 
 // Enhanced validation schema
 const formSchema = z.object({
@@ -53,7 +53,7 @@ export default function ContactSection() {
   return (
     <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
       <div>
-        <Location/>
+     
       </div>
       <div className="container">
         <div className="text-center mb-16">

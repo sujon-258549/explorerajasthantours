@@ -1,4 +1,4 @@
-export default function OfferSection() {
+export default function SpecialOffers() {
     return (
         <section className=" container">
             <div className="rounded-2xl overflow-hidden shadow-lg border">

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Washington D.C. City Tour",
+    "description": "Explore the historic and political heart of the United States with our Washington D.C. City Tour. This full-day guided tour takes you through iconic landmarks such as the White House, the Capitol Building, the Lincoln Memorial, and the Washington Monument. Learn about the history, architecture, and significance of these landmarks from knowledgeable guides who bring stories and history to life. Along the way, enjoy stops at Smithsonian museums, memorials, and scenic viewpoints that offer perfect photo opportunities. Whether you are a history buff, architecture enthusiast, or first-time visitor, this tour provides a comprehensive experience of the capital city. The tour is designed to be accessible, informative, and fun, offering a mix of walking, sightseeing, and relaxation. Comfortable transportation is provided, ensuring you can enjoy the sights without worrying about logistics. This tour is perfect for families, solo travelers, or groups looking to discover the rich cultural and political history of Washington D.C., making it an unforgettable experience.",
+    "price": 120,
+    "duration": "4 hours",
+    "image": "/t1.png"
+  },
+  {
+    "id": 2,
+    "title": "New York City Highlights",
+    "description": "Experience the excitement and energy of New York City with our Highlights Tour. This guided tour is perfect for those who want to see the city’s most famous attractions in one day. Visit iconic landmarks including Times Square, the Empire State Building, and the Statue of Liberty. Learn fascinating stories about the city’s history, culture, and architecture from your expert guide. Walk through Central Park, explore vibrant neighborhoods such as Greenwich Village and SoHo, and enjoy scenic views along the Hudson River. The tour includes optional stops for shopping, dining, or photography to personalize your experience. Whether it’s your first time in the Big Apple or a return visit, this tour ensures you get the most out of your day with a mix of sightseeing, walking, and learning. Comfortable transportation and knowledgeable guides make this an unforgettable New York adventure for all ages.",
+    "price": 250,
+    "duration": "8 hours",
+     "image": "/t2.png"
+  },
+  {
+    "id": 3,
+    "title": "Grand Canyon Adventure",
+    "description": "Discover the breathtaking natural wonder of the Grand Canyon with our full-day adventure tour. This tour takes you through some of the most scenic viewpoints, offering spectacular vistas of deep canyons, layered rock formations, and the Colorado River below. Learn about the geology, history, and Native American heritage of the area from experienced guides who provide fascinating insights throughout the tour. Walk along designated trails, take panoramic photos, and enjoy moments of reflection amidst the grandeur of one of the world’s most famous natural landmarks. The tour is designed to be engaging and safe for all ages, with transportation provided from major hotels or pickup points. Whether you’re an adventure enthusiast, nature lover, or looking for an awe-inspiring experience, the Grand Canyon Adventure is an unforgettable journey into one of nature’s most magnificent creations.",
+    "price": 300,
+    "duration": "6 hours",
+    "image": "/t3.png"
+  },
+  {
+    "id": 4,
+    "title": "Las Vegas Night Tour",
+    "description": "Experience the dazzling lights and excitement of Las Vegas at night with our guided night tour. Explore the famous Las Vegas Strip, home to world-renowned casinos, luxury hotels, and vibrant nightlife. Visit iconic locations such as the Bellagio Fountains, Fremont Street Experience, and the High Roller observation wheel. Learn fun facts and stories about Las Vegas’ history, entertainment, and culture from your knowledgeable guide. The tour includes photo stops, time for sightseeing, and options to enjoy a quick snack or drink at a local hotspot. Perfect for first-time visitors, couples, or groups looking for a lively and memorable evening, this tour offers a blend of entertainment, sightseeing, and local insights. Comfortable transportation ensures you enjoy the city’s highlights without any stress, making this night tour a must-do experience for anyone visiting Las Vegas.",
+    "price": 180,
+    "duration": "5 hours",
+    "image": "/t4.png"
+  },
+  {
+    "id": 5,
+    "title": "San Francisco Golden Gate Tour",
+    "description": "Explore the beauty and charm of San Francisco with our Golden Gate Tour. This full-day guided tour takes you to famous landmarks such as the Golden Gate Bridge, Fisherman’s Wharf, Alcatraz Island (optional), and Lombard Street, known as the crookedest street in the world. Learn about the city’s rich history, cultural heritage, and architecture from experienced guides. Enjoy scenic drives, photo opportunities, and stops at local attractions, including Pier 39 and its resident sea lions. Whether it’s your first visit or a return trip, this tour ensures a comprehensive and memorable experience of San Francisco. Comfortable transportation and knowledgeable guides make this tour suitable for families, solo travelers, and groups. Experience the best of the city, from stunning bay views to iconic landmarks, in a fun, safe, and informative way.",
+    "price": 200,
+    "duration": "6 hours",
+    "image": "/t5.png"
+  },
+  {
+    "id": 6,
+    "title": "Miami Beach Relaxation",
+    "description": "Relax and unwind on the sun-kissed shores of Miami Beach with our full-day beach tour. Enjoy pristine white sand, turquoise waters, and a lively atmosphere perfect for sunbathing, swimming, and water activities. Learn about Miami’s vibrant culture, Art Deco architecture, and history from your guide. Optional activities include beach volleyball, snorkeling, and local culinary experiences. Take advantage of photo opportunities along the scenic coastline and enjoy the relaxed, tropical vibe. Perfect for families, couples, or solo travelers seeking a break from city life, this tour provides a stress-free day of leisure and enjoyment. Comfortable transportation ensures easy access to the best parts of Miami Beach, making it an ideal choice for a rejuvenating and memorable experience.",
+    "price": 150,
+    "duration": "Full Day",
+    "image": "/t6.png"
+  },
+  {
+    "id": 7,
+    "title": "Chicago Architecture River Cruise",
+    "description": "Discover the architectural wonders of Chicago on a guided river cruise. This tour showcases the city’s iconic skyscrapers, historic buildings, and modern designs while gliding along the Chicago River. Learn fascinating stories about the city’s history, architecture, and notable architects from knowledgeable guides. Enjoy stunning views of landmarks such as the Willis Tower, Tribune Tower, and the Marina City complex. The tour is perfect for architecture enthusiasts, history buffs, and anyone looking to experience Chicago from a unique perspective. Comfortable seating, informative commentary, and excellent photo opportunities make this river cruise an unforgettable experience. Ideal for solo travelers, couples, or groups seeking a relaxing and educational tour.",
+    "price": 90,
+    "duration": "2 hours",
+     "image": "/t7.png"
+  },
+  {
+    "id": 8,
+    "title": "Los Angeles Hollywood Tour",
+    "description": "Step into the glamour and excitement of Hollywood with our Los Angeles Hollywood Tour. Visit famous attractions such as the Hollywood Walk of Fame, TCL Chinese Theatre, Griffith Observatory, and the Sunset Strip. Learn insider stories about the movie industry, celebrities, and the history of Hollywood from your guide. Explore vibrant neighborhoods, take photos with iconic landmarks, and enjoy optional stops for shopping, dining, or sightseeing. The tour is designed for first-time visitors, film enthusiasts, and anyone who wants to experience the glitz and charm of Los Angeles. Comfortable transportation ensures a smooth experience throughout the city, making it a memorable day filled with Hollywood magic and entertainment.",
+    "price": 220,
+    "duration": "7 hours",
+     "image": "/t8.png"
+  }
+]

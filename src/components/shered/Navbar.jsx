@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -19,6 +20,8 @@ import {
 } from "@/components/ui/sheet";
 
 const Navbar = () => {
+  const pathname = usePathname(); // Get current path
+
   const logo = {
     url: "/",
     src: "/logo.png",
@@ -52,7 +55,7 @@ const Navbar = () => {
         <nav className="hidden lg:flex items-center gap-1">
           <NavigationMenu>
             <NavigationMenuList className="gap-1">
-              {menu.map((item) => renderMenuItem(item))}
+              {menu.map((item) => renderMenuItem(item, pathname))}
             </NavigationMenuList>
           </NavigationMenu>
         </nav>
@@ -61,8 +64,8 @@ const Navbar = () => {
         <div className="lg:hidden">
           <Sheet>
             <SheetTrigger asChild>
-              <button variant="ghost" size="icon" className="">
-                <Menu className="h-6 w-6 relative" />
+              <button variant="ghost" size="icon">
+                <Menu className="h-6 w-6" />
               </button>
             </SheetTrigger>
             <SheetContent side="left" className="w-[280px] sm:w-[300px]">
@@ -83,7 +86,7 @@ const Navbar = () => {
 
               {/* Mobile Links */}
               <nav className="mt-6 flex flex-col space-y-3">
-                {menu.map((item) => renderMobileMenuItem(item))}
+                {menu.map((item) => renderMobileMenuItem(item, pathname))}
               </nav>
             </SheetContent>
           </Sheet>
@@ -94,11 +97,17 @@ const Navbar = () => {
 };
 
 // Desktop Menu Item Component
-const renderMenuItem = (item) => {
+const renderMenuItem = (item, pathname) => {
+  const isActive = pathname === item.url;
+
   if (item.items) {
     return (
       <NavigationMenuItem key={item.title}>
-        <NavigationMenuTrigger className="text-base font-semibold px-3 py-2 hover:bg-gray-50 data-[state=open]:bg-gray-50">
+        <NavigationMenuTrigger
+          className={`text-base font-semibold px-3 py-2 hover:bg-gray-50 ${
+            isActive ? "text-[#f69228]" : ""
+          }`}
+        >
           {item.title}
         </NavigationMenuTrigger>
         <NavigationMenuContent>
@@ -107,7 +116,9 @@ const renderMenuItem = (item) => {
               <li key={subItem.title}>
                 <NavigationMenuLink
                   href={subItem.url}
-                  className="block px-3 py-2 rounded-md text-sm hover:bg-gray-50"
+                  className={`block px-3 py-2 rounded-md text-sm hover:bg-gray-50 ${
+                    pathname === subItem.url ? "text-[#f69228]" : ""
+                  }`}
                 >
                   {subItem.title}
                 </NavigationMenuLink>
@@ -123,7 +134,9 @@ const renderMenuItem = (item) => {
     <NavigationMenuItem key={item.title}>
       <NavigationMenuLink
         href={item.url}
-        className="text-[14px] font-medium px-3 py-2 rounded-md hover:bg-gray-50"
+        className={`text-[14px] font-medium px-3 py-2 rounded-md hover:bg-gray-50 ${
+          isActive ? "text-[#f69228]" : ""
+        }`}
       >
         {item.title}
       </NavigationMenuLink>
@@ -132,7 +145,9 @@ const renderMenuItem = (item) => {
 };
 
 // Mobile Menu Item Component
-const renderMobileMenuItem = (item) => {
+const renderMobileMenuItem = (item, pathname) => {
+  const isActive = pathname === item.url;
+
   if (item.items) {
     return (
       <div key={item.title} className="flex flex-col space-y-2">
@@ -142,7 +157,9 @@ const renderMobileMenuItem = (item) => {
             <a
               key={subItem.title}
               href={subItem.url}
-              className="text-sm py-1 hover:underline"
+              className={`text-sm py-1 hover:underline ${
+                pathname === subItem.url ? "text-[#f69228]" : ""
+              }`}
             >
               {subItem.title}
             </a>
@@ -156,7 +173,9 @@ const renderMobileMenuItem = (item) => {
     <a
       key={item.title}
       href={item.url}
-      className="block py-1 font-medium text-base hover:underline"
+      className={`block py-1 font-medium text-base hover:underline ${
+        isActive ? "text-[#f69228]" : ""
+      }`}
     >
       {item.title}
     </a>
